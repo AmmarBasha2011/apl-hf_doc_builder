@@ -1,11 +1,11 @@
-# مكتبة hf_doc_builder للغة APL
+# مكتبة doc_builder للغة APL
 
-مكتبة hf_doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `doc_builder`.
+مكتبة doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `doc_builder`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل hf_doc_builder
+عمار مكتبة تحميل doc_builder
 ```
 
 أو من داخل مشروعك:
