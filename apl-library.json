@@ -1,9 +1,9 @@
 {
-  "name": "hf_doc_builder",
+  "name": "doc_builder",
   "package": "hf-doc-builder",
   "version": "1.0.0",
-  "title": "مكتبة hf_doc_builder للغة APL",
-  "description": "مكتبة hf_doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة doc_builder.",
+  "title": "مكتبة doc_builder للغة APL",
+  "description": "مكتبة doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة doc_builder.",
   "entry": "hf_doc_builder_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
